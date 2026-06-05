@@ -1,0 +1,20 @@
+<!-- FastDDS: 所有 topic 默认 best_effort，消除 ACK 回压 -->
+<dds xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+     xsi:noNamespaceSchemaLocation="http://www.eprosima.com/XMLSchemas/fastRTPS_Profiles">
+  <profiles>
+    <publisher profile_name="best_effort_pub" is_default_profile="true">
+      <qos>
+        <reliability>
+          <kind>BEST_EFFORT_RELIABILITY_QOS</kind>
+        </reliability>
+      </qos>
+    </publisher>
+    <subscriber profile_name="best_effort_sub" is_default_profile="true">
+      <qos>
+        <reliability>
+          <kind>BEST_EFFORT_RELIABILITY_QOS</kind>
+        </reliability>
+      </qos>
+    </subscriber>
+  </profiles>
+</dds>
